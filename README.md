@@ -2,7 +2,7 @@
 
 An interactive world map of major U.S. military installations and access sites.
 
-**[Open the map](https://YOUR-GITHUB-USERNAME.github.io/us_military_footprint/)**
+**[Open the map](https://inventory50.github.io/us_military_footprint/)**
 
 ## What it shows
 - 70 sites across 10 regions: North America, Europe, Asia, Middle East, Africa, Oceania, Southeast Asia, South America, the Caribbean, and Central America
