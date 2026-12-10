@@ -7,8 +7,11 @@ An interactive world map of major U.S. military installations and access sites.
 ## What it shows
 - 70 sites across 10 regions: North America, Europe, Asia, Middle East, Africa, Oceania, Southeast Asia, South America, the Caribbean, and Central America
 - Sites color-coded by region
-- Sidebar region filters, plus Show all / Hide all
-- Click a marker for the base name, branch, and notes
+- Search box to jump to a base by name, country, or branch
+- Filters by theatre, branch (Army, Navy, Air Force, Marine Corps, Space Force, Other), and type
+- Marker shapes show type: circle = U.S. soil, square = overseas base, ring = access site, dashed circle = in flux (reactivating or drawing down)
+- Click a marker for the base name, branch, type, and notes
+- Pin coordinates were checked against airfield reference data (Dec 2026); any pin that is not verified is flagged as approximate in its popup
 
 ## Running it locally
 Open `index.html` in any browser. Site data is embedded in the file. The Leaflet library, fonts, and map tiles load over the internet, so a connection is required.
